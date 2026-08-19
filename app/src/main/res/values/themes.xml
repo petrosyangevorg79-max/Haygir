@@ -1,0 +1,32 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Theme.Haygir" parent="Theme.Material3.Light.NoActionBar">
+        <!-- Disable dynamic colors if any application-wide setting is active, though we handle it here by overrides -->
+
+        <!-- Primary brand color: Armenian Red -->
+        <item name="colorPrimary">#8B1A1A</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#FFEBEE</item>
+        <item name="colorOnPrimaryContainer">#8B1A1A</item>
+
+        <!-- Secondary brand color: Gold -->
+        <item name="colorSecondary">@color/gold</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="colorSecondaryContainer">@color/gold_light</item>
+        <item name="colorOnSecondaryContainer">@color/gold_dark</item>
+
+        <!-- Tertiary color -->
+        <item name="colorTertiary">#4E342E</item>
+        <item name="colorOnTertiary">#FFFFFF</item>
+
+        <!-- Background and surface colors: Parchment -->
+        <item name="android:windowBackground">#FDF6EE</item>
+        <item name="colorSurface">#FDF6EE</item>
+        <item name="colorOnSurface">#2C1B1B</item>
+        <item name="colorSurfaceVariant">#F5EAD2</item>
+        <item name="colorOnSurfaceVariant">#8B1A1A</item>
+
+        <item name="android:statusBarColor">#00000000</item>
+        <item name="android:navigationBarColor">#00000000</item>
+    </style>
+</resources>

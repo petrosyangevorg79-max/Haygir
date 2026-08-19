@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="16.dp"
+    android:gravity="center_vertical">
+
+    <ImageView
+        android:layout_width="24.dp"
+        android:layout_height="24.dp"
+        android:src="@android:drawable/ic_menu_recent_history"
+        android:contentDescription="@null" />
+
+    <TextView
+        android:id="@+id/historyText"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16.dp"
+        android:layout_weight="1"
+        android:textAppearance="?attr/textAppearanceBodyLarge" />
+
+</LinearLayout>

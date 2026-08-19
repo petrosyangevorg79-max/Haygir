@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">ՀայԳիր</string>
+    <string name="subtitle">Հայ դասական գրականություն</string>
+    <string name="catalog">Կատալոգ</string>
+    <string name="search">Որոնում</string>
+    <string name="ai_chat">ԱԲ Զրույց</string>
+    <string name="favorites">Նախընտրածներ</string>
+    <string name="authors">Հեղինակներ</string>
+    <string name="biography">Կենսագրություն</string>
+    <string name="works">Ստեղծագործություններ</string>
+    <string name="quotes">Մեջբերումներ</string>
+    <string name="search_hint">Որոնել հեղինակ…</string>
+    <string name="no_favorites">Դուք դեռ չունեք նախընտրած հեղինակներ</string>
+    <string name="ask_ai">Հարցրեք ԱԲ օգնականին…</string>
+    <string name="born">Ծնվել է՝</string>
+    <string name="died">Մահացել է՝</string>
+    <string name="period">Ժամանակաշրջան</string>
+    <string name="genre">Ժանր</string>
+    <string name="send">Ուղարկել</string>
+    <string name="ask_ai_button">Հարցնել ԱԲ-ին</string>
+    <string name="clear_history">Մաքրել</string>
+    <string name="search_history">Որոնման պատմություն</string>
+    <string name="filter_all">Բոլորը</string>
+    <string name="filter_classical">Դասական</string>
+    <string name="filter_modern">Ժամանակակից</string>
+    <string name="filter_soviet">Խորհրդային</string>
+    <string name="filter_medieval">Միջնադար</string>
+    <string name="chat_welcome">Ողջույն: Ես քո ԱԲ օգնականն եմ:\nՀարցրու ինձ հայ դասականների կամ\nնրանց ստեղծագործությունների մասին:</string>
+    <string name="new_chat">Նոր զրույց</string>
+    <string name="chat_history">Պատմություն</string>
+</resources>

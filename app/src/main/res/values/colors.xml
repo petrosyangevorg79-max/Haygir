@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#8B1A1A</color>
+    <color name="primary_variant">#6B1414</color>
+    <color name="on_primary">#FFFFFF</color>
+
+    <color name="secondary">#C9A96E</color>
+    <color name="on_secondary">#000000</color>
+
+    <color name="background">#FDF6EE</color>
+    <color name="on_background">#2C1B1B</color>
+
+    <color name="surface">#FDF6EE</color>
+    <color name="on_surface">#2C1B1B</color>
+
+    <color name="gold">#C5A059</color>
+    <color name="gold_dark">#9C7D41</color>
+    <color name="gold_light">#E2D3B4</color>
+    <color name="deep_red">#8B1A1A</color>
+    <color name="deep_red_alpha">#4D8B1A1A</color>
+    <color name="parchment">#FDF6EE</color>
+    <color name="parchment_dark">#F5EAD2</color>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="gray">#8E8E8E</color>
+</resources>
